@@ -1,0 +1,31 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_putstr_fd.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: claudgar <claudgar@student.42malaga.com    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2024/09/21 22:09:33 by claudgar          #+#    #+#             */
+/*   Updated: 2024/11/02 13:47:24 by claudgar         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+void	ft_putstr_fd(char *s, int fd)
+{
+	while (*s)
+	{
+		write (fd, s, 1);
+		s++;
+	}
+}
+
+/*int	main(void)
+{
+	char	s[10] = "Team Iron";
+	int	fd = 1;
+
+	ft_putstr_fd(s, fd);
+	return (0);
+}*/
